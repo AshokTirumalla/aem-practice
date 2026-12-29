@@ -1,0 +1,15 @@
+{
+    "data":{
+    "jcr:primaryType": "nt:unstructured",
+    "jcr:createdBy": "admin",
+    "jcr:lastModifiedBy": "admin",
+    "designation": "Software",
+    "jcr:created": "Tue Dec 29 2026 13:26:47 GMT+0530",
+    "phonenumber": "9789393933",
+    "age": "25",
+    "name": "Sindhu",
+    "company": "Accenture",
+    "jcr:lastModified": "Tue Dec 29 2026 13:43:09 GMT+0530",
+    "sling:resourceType": "practice/components/employeeDetailsSling"
+    }
+}

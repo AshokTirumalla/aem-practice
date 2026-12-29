@@ -1,0 +1,14 @@
+{
+ "data" :  {
+  "jcr:primaryType": "nt:unstructured",
+  "jcr:createdBy": "admin",
+  "eyebrow": "eyebrow-test",
+  "header": "header-sample",
+  "jcr:lastModifiedBy": "admin",
+  "jcr:created": "Mon Dec 28 2026 20:34:34 GMT+0530",
+  "text": "some text",
+  "title": "Ashok",
+  "jcr:lastModified": "Mon Dec 28 2026 20:35:43 GMT+0530",
+  "sling:resourceType": "practice/components/secondComponent"
+    }
+}

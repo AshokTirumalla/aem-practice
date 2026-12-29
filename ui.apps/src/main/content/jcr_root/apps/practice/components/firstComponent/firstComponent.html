@@ -1,0 +1,16 @@
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html">
+<sly data-sly-call="${clientlib.all @categories='practice.tutorials'}"/>
+
+<div data-emptytext="First Component" class="cq-placeholder"></div>
+
+<sly data-sly-test=${properties.title}> 
+<div>
+<h3>The title property goes here : </h3>
+<p>${properties.title}</p>
+<h2 class="first-component-text">Title of the page is : ${currentPage.title} </h2>
+<p data-sly-text=${properties.title}>the title is being replaced here</p>
+<p data-sly-attribute.title=${currentPage.title}> Setting Attribute here</p>
+</div>
+</sly>
+
+
