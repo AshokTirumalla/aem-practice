@@ -1,0 +1,27 @@
+{
+
+    "data": {
+        "jcr:primaryType": "nt:unstructured",
+        "jcr:createdBy": "admin",
+        "jcr:lastModifiedBy": "admin",
+        "designation": "Software",
+        "jcr:created": "Tue Dec 29 2026 19:24:17 GMT+0530",
+        "phonenumber": "8555861198",
+        "age": "28",
+        "name": "Tirumalla",
+        "company": "Accenture",
+        "jcr:lastModified": "Tue Dec 29 2026 19:40:59 GMT+0530",
+        "sling:resourceType": "practice/components/employeeDetailsMultifield",
+        "skills": {
+            "jcr:primaryType": "nt:unstructured",
+            "item0": {
+            "jcr:primaryType": "nt:unstructured",
+            "skill": "AEM"
+            },
+            "item1": {
+            "jcr:primaryType": "nt:unstructured",
+            "skill": "JAVA"
+            }
+        }
+    }
+}

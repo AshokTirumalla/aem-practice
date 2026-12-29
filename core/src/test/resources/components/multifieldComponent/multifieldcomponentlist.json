@@ -1,0 +1,25 @@
+{
+    "data": {
+        "jcr:primaryType": "nt:unstructured",
+        "jcr:createdBy": "admin",
+        "jcr:lastModifiedBy": "admin",
+        "jcr:created": "Tue Dec 29 2026 18:47:35 GMT+0530",
+        "text": "some text",
+        "title": "Ashok",
+        "jcr:lastModified": "Tue Dec 29 2026 18:53:29 GMT+0530",
+        "sling:resourceType": "practice/components/multifieldComponent",
+        "multifieldList": {
+            "jcr:primaryType": "nt:unstructured",
+            "item0": {
+            "jcr:primaryType": "nt:unstructured",
+            "eyebrow": "eyebrow1",
+            "header": "header1"
+            },
+            "item1": {
+            "jcr:primaryType": "nt:unstructured",
+            "eyebrow": "eyebrow2",
+            "header": "header2"
+            }
+        }
+    }
+}
